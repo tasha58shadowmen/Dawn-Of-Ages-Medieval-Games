@@ -208,4 +208,4 @@ This repository serves as the official landing page for **Dawn of Ages**. The so
 **Get the most recent version of Dawn of Ages today!**
 
 ---
-**Last updated:** 2026-12-12 03:54:03 UTC
+**Last updated:** 2026-12-12 19:09:18 UTC
